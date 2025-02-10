@@ -1,0 +1,5 @@
+// https://api.openweathermap.org/data/2.5/weather?q={city name}&appid={API Key}
+# API key : f4b9311f1ab0ce09d3e7884e7835ea82
+# Icons => npm i react-Icons
+# Bootstrap => npm i bootstrap
+# Axios => npm i axios
